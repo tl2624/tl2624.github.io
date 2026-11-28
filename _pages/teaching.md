@@ -7,8 +7,6 @@ redirect_from:
 author_profile: true
 ---
 
-In addition to my regular teaching at the Marxe School, I have taught a causal inference course at the Inter-university Consortium for Political and Social Research (ICPSR) summer program since 2018, and a course on African politics at the City College of New York. I also teach the third course of the political science Ph.D. methods sequence at the CUNY Graduate Center and will teach the second at Columbia University in Spring 2027.
-
 ## Doctoral
 
 - **Quantitative Methods 2: Statistical Theory and Causal Inference** (POLS GU4722). Political Science, Columbia University. S27. *Second course in the Ph.D. methods sequence.*
