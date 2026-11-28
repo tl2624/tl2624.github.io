@@ -1,9 +1,9 @@
 ---
 layout: single
 title: ""
-permalink: /publications/
+permalink: /research/
 redirect_from:
-  - /research/
+  - /publications/
 author_profile: true
 ---
 

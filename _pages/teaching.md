@@ -1,9 +1,9 @@
 ---
 layout: single
 title: ""
-permalink: /courses/
+permalink: /teaching/
 redirect_from:
-  - /teaching/
+  - /courses/
 author_profile: true
 ---
 
