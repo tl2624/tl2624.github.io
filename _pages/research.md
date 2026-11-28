@@ -42,45 +42,45 @@ and pages for an article; volume, chapter and pages for a chapter.
 
 ## Published and Accepted Papers
 
-Leavitt, T. (2023). Randomization-Based, Bayesian Inference of Causal Effects. *Journal of Causal Inference*, 11(1), 20220025. [DOI: 10.1515/jci-2022-0025](https://doi.org/10.1515/jci-2022-0025)  
-**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_2023.pdf) | [Abstract](#abs-leavitt2023)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/bayesian-randomization-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt2023)
+Leavitt, T. Beyond Pretrends: A Discordance-Based Sensitivity Analysis for Difference-in-Differences. Accepted at *Observational Studies*. [arXiv:2609.19081](https://arxiv.org/abs/2609.19081)  
+**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Accepted.pdf) | [Abstract](#abs-leavitt-did)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/did-discordance-sensitivity)
 
-<div class="pub-toggle-body" id="abs-leavitt2023" markdown="1">
-Bayesian causal inference in randomized experiments usually imposes model-based structure on potential outcomes. Yet causal inferences from randomized experiments are especially credible because they depend on a known assignment process, not a probability model of potential outcomes. In this article, I derive a randomization-based procedure for Bayesian inference of causal effects in a finite population setting. I formally show that this procedure satisfies Bayesian analogues of unbiasedness and consistency under weak conditions on a prior distribution. Unlike existing model-based methods of Bayesian causal inference, my procedure supposes neither probability models that generate potential outcomes nor independent and identically distributed random sampling. Unlike existing randomization-based methods of Bayesian causal inference, my procedure does not suppose that potential outcomes are discrete and bounded. Consequently, researchers can reap the benefits of Bayesian inference without sacrificing the properties that make inferences from randomized experiments especially credible in the first place.
+<div class="pub-toggle-body" id="abs-leavitt-did" markdown="1">
+In the canonical Difference-in-Differences design, the control group’s post-treatment change serves as an imputation of the treated group’s counterfactual change in the same period, an imputation justified by parallel trends. However, differences in group composition can produce between-group differences in how outcomes would evolve over time, rendering this imputation vulnerable to confounding. An alternative imputation — such as one based on the treated group’s pre-treatment change — avoids such between-group confounding but introduces the risk of confounding from within-group temporal shifts. Ideally, both imputations, each vulnerable to different sources of confounding, would have concordant values, thereby yielding the same causal conclusions. When the imputations are discordant, conclusions under parallel trends hinge more critically on that assumption since alternative imputations would point to different results. Yet in these scenarios, existing pretrends-based sensitivity analyses can show low sensitivity because they ignore post-treatment deviations from pretrends in the control group. This paper therefore proposes a discordance-based sensitivity model in which parallel pretrends are necessary but not sufficient for low sensitivity. I formally justify this model in terms of the expected distance between the ATT under parallel trends and under alternative assumptions, weighted by the joint plausibility of those assumptions. I then provide a decision-theoretic rationale for benchmarking violations of parallel trends using the worst-case discordance between the parallel trends imputation and alternative imputations. Finally, I apply both pretrends- and discordance-based sensitivity models to assess how a labor supply shock influenced electoral support for apartheid-era policies in South Africa, showing how the two approaches yield different results.
 </div>
 
-<div class="pub-toggle-body" id="bib-leavitt2023">
-{% raw %}<pre>@article{leavitt2023randomization,
-  title     = {Randomization-Based, {Bayesian} Inference of Causal Effects},
+Leavitt, T. and L. W. Miratrix. Building a Design-Based Matching Pipeline: From Principles to Practical Implementation in R. Accepted at *Observational Studies*.  
+**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Miratrix_Accepted.pdf) | [Abstract](#abs-leavitt-miratrix)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/matching-guide)
+
+<div class="pub-toggle-body" id="abs-leavitt-miratrix" markdown="1">
+Matching, a canonical design for observational studies, takes many forms that rest on distinct — yet often implicit — statistical principles. We construct a matching pipeline for practitioners that makes these principles explicit and integrates stages often treated separately within a coherent design-based framework. The pipeline begins from the conceptual ideal of a randomized experiment, traces how observational studies depart from it, and then employs matching to approximate that ideal. The next stage is inference under the as-if randomization assumption that matched sets are equivalent to a collection of randomized experiments within blocks, where each block has a fixed number of treated units equal to the number observed in that set. Under this assumption, we consider inference on all individual effects in the “sharp” framework and on the average effect in the “weak” framework. The final stage is a sensitivity analysis to assess, under either framework, how inferences change under departures from as-if randomization. Each step includes extensively commented R code that equips practitioners to implement both established and newly developed procedures, including several not yet available in existing R packages. We illustrate the full workflow through an application examining the effect of United Nations peacekeeping interventions on the duration of post-conflict peace.
+</div>
+
+Leavitt, T. and V. Rivera-Burgos. (In press). Navigating the Mismeasurement of Intermediary Variables in Message-Based Experiments. *Political Science Research and Methods*, First View. [DOI: 10.1017/psrm.2025.10082](https://doi.org/10.1017/psrm.2025.10082)  
+**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Rivera-Burgos_First_View.pdf) | [Abstract](#abs-leavitt-rivera-burgos-psrm)&nbsp;· **Replication&nbsp;material**:&nbsp;[Dataverse](https://doi.org/10.7910/DVN/X3CORT) | [GitHub](https://github.com/tl2624/message-based-experiments)
+
+<div class="pub-toggle-body" id="abs-leavitt-rivera-burgos-psrm" markdown="1">
+Researchers frequently deliver treatments through messages, as in many audit and get-out-the-vote (GOTV) experiments. These message-based experiments often hinge on intermediary variables—actions subjects must take to actually receive the treatment or control embedded in a message. Whether subjects open the message is a crucial intermediary step, which can serve as a condition for estimating downstream treatment effects or as an outcome of interest in its own right. Yet opens are often measured with error, most notably when some openers are misclassified as non-openers in email-based studies. We characterize the resulting bias, derive interpretable bounds on effects for well-defined subgroups, and provide sensitivity analyses for mismeasurement, thereby offering practical guidance for message-based experiments conducted through email and other communication technologies.
+</div>
+
+Leavitt, T. (2026). Fisher Meets Bayes: The Value of Randomisation for Bayesian Inference of Causal Effects. *International Statistical Review*, 94(1), 188-201. [DOI: 10.1111/insr.12598](https://doi.org/10.1111/insr.12598)  
+**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_2026a.pdf) | [Abstract](#abs-leavitt2026)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/fisher-meets-bayes-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt2026)
+
+<div class="pub-toggle-body" id="abs-leavitt2026" markdown="1">
+For a Bayesian agent with beliefs about the relationship between covariates and potential outcomes, deterministically selecting an assignment that yields optimal covariate balance rationally dominates randomisation. However, randomisation—by enabling control over the probabilities of erroneous causal conclusions due to unknown covariate imbalances—offers insurance against the possibility that an agent’s beliefs may be misleading. For the most part, such rational justifications for optimum assignment have presupposed the framework of Bayesian inference, while such epistemic justifications for randomisation have presupposed the framework of significance testing. In this paper, I build on a conception of balance that seems inextricable from the significance testing framework, Fisherian balance, to show that it implies an analogous epistemic justification for randomisation within the framework of Bayesian inference. Consequently, for the choice between optimum and random assignment, this paper shows that epistemic justifications need not be wedded to significance testing nor must Bayesian inference be wedded to rational justifications.
+</div>
+
+<div class="pub-toggle-body" id="bib-leavitt2026">
+{% raw %}<pre>@article{leavitt2026fisher,
+  title     = {{Fisher} Meets {Bayes}: The Value of Randomisation for {Bayesian} Inference of Causal Effects},
   author    = {Leavitt, Thomas},
-  journal   = {Journal of Causal Inference},
-  volume    = {11},
+  journal   = {International Statistical Review},
+  volume    = {94},
   number    = {1},
-  pages     = {20220025},
-  year      = {2023},
-  publisher = {De Gruyter},
-  doi       = {10.1515/jci-2022-0025}
-}</pre>{% endraw %}
-</div>
-
-Leavitt, T. and V. Rivera-Burgos (2024). Audit Experiments of Racial Discrimination and the Importance of Symmetry in Exposure to Cues. *Political Analysis*, 32(4), 445-462. [DOI: 10.1017/pan.2024.3](https://doi.org/10.1017/pan.2024.3)  
-**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Rivera-Burgos_2024.pdf) | [Abstract](#abs-leavitt-rivera-burgos2024)&nbsp;· **Replication&nbsp;material**:&nbsp;[Dataverse](https://doi.org/10.7910/DVN/R3JGWS) | [GitHub](https://github.com/tl2624/audit-symmetry-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt-rivera-burgos2024)
-
-<div class="pub-toggle-body" id="abs-leavitt-rivera-burgos2024" markdown="1">
-Researchers are often interested in whether discrimination on the basis of racial cues persists above and beyond discrimination on the basis of nonracial attributes that decision makers—e.g., employers and legislators—infer from such cues. We show that existing audit experiments may be unable to parse these mechanisms because of an asymmetry in when decision makers are exposed to cues of race and additional signals intended to rule out discrimination due to other attributes. For example, email audit experiments typically cue race via the name in the email address, at which point legislators can choose to open the email, but cue other attributes in the body of the email, which decision makers can be exposed to only after opening the email. We derive the bias resulting from this asymmetry and then propose two distinct solutions for email audit experiments. The first exposes decision makers to all cues before the decision to open. The second crafts the email to ensure no discrimination in opening and then exposes decision makers to all cues in the body of the email after opening. This second solution works without measures of opening, but can be improved when researchers do measure opening, even if with error.
-</div>
-
-<div class="pub-toggle-body" id="bib-leavitt-rivera-burgos2024">
-{% raw %}<pre>@article{leavitt2024audit,
-  title     = {Audit Experiments of Racial Discrimination and the Importance of Symmetry in Exposure to Cues},
-  author    = {Leavitt, Thomas and Rivera-Burgos, Viviana},
-  journal   = {Political Analysis},
-  volume    = {32},
-  number    = {4},
-  pages     = {445--462},
-  year      = {2024},
-  publisher = {Cambridge University Press},
-  doi       = {10.1017/pan.2024.3}
+  pages     = {188--201},
+  year      = {2026},
+  publisher = {Wiley},
+  doi       = {10.1111/insr.12598}
 }</pre>{% endraw %}
 </div>
 
@@ -105,46 +105,46 @@ To investigate causal impacts, many researchers use controlled pre-post designs 
 }</pre>{% endraw %}
 </div>
 
-Leavitt, T. (2026). Fisher Meets Bayes: The Value of Randomisation for Bayesian Inference of Causal Effects. *International Statistical Review*, 94(1), 188-201. [DOI: 10.1111/insr.12598](https://doi.org/10.1111/insr.12598)  
-**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_2026a.pdf) | [Abstract](#abs-leavitt2026)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/fisher-meets-bayes-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt2026)
+Leavitt, T. and V. Rivera-Burgos (2024). Audit Experiments of Racial Discrimination and the Importance of Symmetry in Exposure to Cues. *Political Analysis*, 32(4), 445-462. [DOI: 10.1017/pan.2024.3](https://doi.org/10.1017/pan.2024.3)  
+**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Rivera-Burgos_2024.pdf) | [Abstract](#abs-leavitt-rivera-burgos2024)&nbsp;· **Replication&nbsp;material**:&nbsp;[Dataverse](https://doi.org/10.7910/DVN/R3JGWS) | [GitHub](https://github.com/tl2624/audit-symmetry-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt-rivera-burgos2024)
 
-<div class="pub-toggle-body" id="abs-leavitt2026" markdown="1">
-For a Bayesian agent with beliefs about the relationship between covariates and potential outcomes, deterministically selecting an assignment that yields optimal covariate balance rationally dominates randomisation. However, randomisation—by enabling control over the probabilities of erroneous causal conclusions due to unknown covariate imbalances—offers insurance against the possibility that an agent’s beliefs may be misleading. For the most part, such rational justifications for optimum assignment have presupposed the framework of Bayesian inference, while such epistemic justifications for randomisation have presupposed the framework of significance testing. In this paper, I build on a conception of balance that seems inextricable from the significance testing framework, Fisherian balance, to show that it implies an analogous epistemic justification for randomisation within the framework of Bayesian inference. Consequently, for the choice between optimum and random assignment, this paper shows that epistemic justifications need not be wedded to significance testing nor must Bayesian inference be wedded to rational justifications.
+<div class="pub-toggle-body" id="abs-leavitt-rivera-burgos2024" markdown="1">
+Researchers are often interested in whether discrimination on the basis of racial cues persists above and beyond discrimination on the basis of nonracial attributes that decision makers—e.g., employers and legislators—infer from such cues. We show that existing audit experiments may be unable to parse these mechanisms because of an asymmetry in when decision makers are exposed to cues of race and additional signals intended to rule out discrimination due to other attributes. For example, email audit experiments typically cue race via the name in the email address, at which point legislators can choose to open the email, but cue other attributes in the body of the email, which decision makers can be exposed to only after opening the email. We derive the bias resulting from this asymmetry and then propose two distinct solutions for email audit experiments. The first exposes decision makers to all cues before the decision to open. The second crafts the email to ensure no discrimination in opening and then exposes decision makers to all cues in the body of the email after opening. This second solution works without measures of opening, but can be improved when researchers do measure opening, even if with error.
 </div>
 
-<div class="pub-toggle-body" id="bib-leavitt2026">
-{% raw %}<pre>@article{leavitt2026fisher,
-  title     = {{Fisher} Meets {Bayes}: The Value of Randomisation for {Bayesian} Inference of Causal Effects},
-  author    = {Leavitt, Thomas},
-  journal   = {International Statistical Review},
-  volume    = {94},
-  number    = {1},
-  pages     = {188--201},
-  year      = {2026},
-  publisher = {Wiley},
-  doi       = {10.1111/insr.12598}
+<div class="pub-toggle-body" id="bib-leavitt-rivera-burgos2024">
+{% raw %}<pre>@article{leavitt2024audit,
+  title     = {Audit Experiments of Racial Discrimination and the Importance of Symmetry in Exposure to Cues},
+  author    = {Leavitt, Thomas and Rivera-Burgos, Viviana},
+  journal   = {Political Analysis},
+  volume    = {32},
+  number    = {4},
+  pages     = {445--462},
+  year      = {2024},
+  publisher = {Cambridge University Press},
+  doi       = {10.1017/pan.2024.3}
 }</pre>{% endraw %}
 </div>
 
-Leavitt, T. and V. Rivera-Burgos. (In press). Navigating the Mismeasurement of Intermediary Variables in Message-Based Experiments. *Political Science Research and Methods*, First View. [DOI: 10.1017/psrm.2025.10082](https://doi.org/10.1017/psrm.2025.10082)  
-**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Rivera-Burgos_First_View.pdf) | [Abstract](#abs-leavitt-rivera-burgos-psrm)&nbsp;· **Replication&nbsp;material**:&nbsp;[Dataverse](https://doi.org/10.7910/DVN/X3CORT) | [GitHub](https://github.com/tl2624/message-based-experiments)
+Leavitt, T. (2023). Randomization-Based, Bayesian Inference of Causal Effects. *Journal of Causal Inference*, 11(1), 20220025. [DOI: 10.1515/jci-2022-0025](https://doi.org/10.1515/jci-2022-0025)  
+**Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_2023.pdf) | [Abstract](#abs-leavitt2023)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/bayesian-randomization-replication)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt2023)
 
-<div class="pub-toggle-body" id="abs-leavitt-rivera-burgos-psrm" markdown="1">
-Researchers frequently deliver treatments through messages, as in many audit and get-out-the-vote (GOTV) experiments. These message-based experiments often hinge on intermediary variables—actions subjects must take to actually receive the treatment or control embedded in a message. Whether subjects open the message is a crucial intermediary step, which can serve as a condition for estimating downstream treatment effects or as an outcome of interest in its own right. Yet opens are often measured with error, most notably when some openers are misclassified as non-openers in email-based studies. We characterize the resulting bias, derive interpretable bounds on effects for well-defined subgroups, and provide sensitivity analyses for mismeasurement, thereby offering practical guidance for message-based experiments conducted through email and other communication technologies.
+<div class="pub-toggle-body" id="abs-leavitt2023" markdown="1">
+Bayesian causal inference in randomized experiments usually imposes model-based structure on potential outcomes. Yet causal inferences from randomized experiments are especially credible because they depend on a known assignment process, not a probability model of potential outcomes. In this article, I derive a randomization-based procedure for Bayesian inference of causal effects in a finite population setting. I formally show that this procedure satisfies Bayesian analogues of unbiasedness and consistency under weak conditions on a prior distribution. Unlike existing model-based methods of Bayesian causal inference, my procedure supposes neither probability models that generate potential outcomes nor independent and identically distributed random sampling. Unlike existing randomization-based methods of Bayesian causal inference, my procedure does not suppose that potential outcomes are discrete and bounded. Consequently, researchers can reap the benefits of Bayesian inference without sacrificing the properties that make inferences from randomized experiments especially credible in the first place.
 </div>
 
-Leavitt, T. and L. W. Miratrix. Building a Design-Based Matching Pipeline: From Principles to Practical Implementation in R. Accepted at *Observational Studies*.  
-**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Miratrix_Accepted.pdf) | [Abstract](#abs-leavitt-miratrix)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/matching-guide)
-
-<div class="pub-toggle-body" id="abs-leavitt-miratrix" markdown="1">
-Matching, a canonical design for observational studies, takes many forms that rest on distinct — yet often implicit — statistical principles. We construct a matching pipeline for practitioners that makes these principles explicit and integrates stages often treated separately within a coherent design-based framework. The pipeline begins from the conceptual ideal of a randomized experiment, traces how observational studies depart from it, and then employs matching to approximate that ideal. The next stage is inference under the as-if randomization assumption that matched sets are equivalent to a collection of randomized experiments within blocks, where each block has a fixed number of treated units equal to the number observed in that set. Under this assumption, we consider inference on all individual effects in the “sharp” framework and on the average effect in the “weak” framework. The final stage is a sensitivity analysis to assess, under either framework, how inferences change under departures from as-if randomization. Each step includes extensively commented R code that equips practitioners to implement both established and newly developed procedures, including several not yet available in existing R packages. We illustrate the full workflow through an application examining the effect of United Nations peacekeeping interventions on the duration of post-conflict peace.
-</div>
-
-Leavitt, T. Beyond Pretrends: A Discordance-Based Sensitivity Analysis for Difference-in-Differences. Accepted at *Observational Studies*. [arXiv:2609.19081](https://arxiv.org/abs/2609.19081)  
-**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Accepted.pdf) | [Abstract](#abs-leavitt-did)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/did-discordance-sensitivity)
-
-<div class="pub-toggle-body" id="abs-leavitt-did" markdown="1">
-In the canonical Difference-in-Differences design, the control group’s post-treatment change serves as an imputation of the treated group’s counterfactual change in the same period, an imputation justified by parallel trends. However, differences in group composition can produce between-group differences in how outcomes would evolve over time, rendering this imputation vulnerable to confounding. An alternative imputation — such as one based on the treated group’s pre-treatment change — avoids such between-group confounding but introduces the risk of confounding from within-group temporal shifts. Ideally, both imputations, each vulnerable to different sources of confounding, would have concordant values, thereby yielding the same causal conclusions. When the imputations are discordant, conclusions under parallel trends hinge more critically on that assumption since alternative imputations would point to different results. Yet in these scenarios, existing pretrends-based sensitivity analyses can show low sensitivity because they ignore post-treatment deviations from pretrends in the control group. This paper therefore proposes a discordance-based sensitivity model in which parallel pretrends are necessary but not sufficient for low sensitivity. I formally justify this model in terms of the expected distance between the ATT under parallel trends and under alternative assumptions, weighted by the joint plausibility of those assumptions. I then provide a decision-theoretic rationale for benchmarking violations of parallel trends using the worst-case discordance between the parallel trends imputation and alternative imputations. Finally, I apply both pretrends- and discordance-based sensitivity models to assess how a labor supply shock influenced electoral support for apartheid-era policies in South Africa, showing how the two approaches yield different results.
+<div class="pub-toggle-body" id="bib-leavitt2023">
+{% raw %}<pre>@article{leavitt2023randomization,
+  title     = {Randomization-Based, {Bayesian} Inference of Causal Effects},
+  author    = {Leavitt, Thomas},
+  journal   = {Journal of Causal Inference},
+  volume    = {11},
+  number    = {1},
+  pages     = {20220025},
+  year      = {2023},
+  publisher = {De Gruyter},
+  doi       = {10.1515/jci-2022-0025}
+}</pre>{% endraw %}
 </div>
 
 ## Under Review
@@ -164,29 +164,6 @@ Empirical studies of racial discrimination vary race while holding nonracial tra
 </div>
 
 ## Book Chapters
-
-Bowers, J. and T. Leavitt (2020). Causality and design-based inference. In L. Curini and R. Franzese (Eds.), The SAGE Handbook of Research Methods in Political Science and International Relations, Volume 2, Chapter 41, pp. 769-804. Thousand Oaks, CA: SAGE Publications. [DOI: 10.4135/9781526486387.n44](https://doi.org/10.4135/9781526486387.n44)  
-**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Bowers_Leavitt_2020.pdf) | [Abstract](#abs-bowers-leavitt2020)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-bowers-leavitt2020)
-
-<div class="pub-toggle-body" id="abs-bowers-leavitt2020" markdown="1">
-Counterfactual causal quantities cannot be observed, but researchers can use statistical procedures – namely, estimators and hypothesis tests – to draw inferences from data that can be observed. In this chapter, we present a unified account of estimation and testing for causal inference, showing how a study’s research design can provide a foundation for both estimators and tests. We show how certain characteristics of research designs can justify claims that a given estimator or test has ‘good’ properties (e.g., unbiasedness, consistency, controlled error rates). We first develop ideas in the context of a randomized controlled experiment. In that context, we juxtapose estimations of and tests about causal effects and then provide an explicit comparison of Fisherian and Neymanian hypothesis tests. We then extend our analysis to research designs that are either partially controlled (e.g., experiments with noncompliance and/or attrition) or uncontrolled (e.g., observational studies). We show the ways in which knowledge and assumptions about research design – as well as assessments of how inferences would change should these assumptions be false – constitute a reliable basis for causal inference. We conclude by discussing the value of design-based causal inference in light of recent debates on its role in social scientific inquiry more broadly.
-</div>
-
-<div class="pub-toggle-body" id="bib-bowers-leavitt2020">
-{% raw %}<pre>@incollection{bowers2020causality,
-  title     = {Causality and Design-Based Inference},
-  author    = {Bowers, Jake and Leavitt, Thomas},
-  editor    = {Curini, Luigi and Franzese, Robert},
-  booktitle = {The {SAGE} Handbook of Research Methods in Political Science and International Relations},
-  volume    = {2},
-  chapter   = {41},
-  pages     = {769--804},
-  year      = {2020},
-  publisher = {SAGE Publications},
-  address   = {Thousand Oaks, CA},
-  doi       = {10.4135/9781526486387.n44}
-}</pre>{% endraw %}
-</div>
 
 Green, D. P., T. Leavitt, and D. Markovits (2023). Challenges that Proprietary Research Poses for Meta-analysis. In J. M. Box-Steffensmeier, D. P. Christenson, and V. Sinclair-Chapman (Eds.), Oxford Handbook of Engaged Methodological Pluralism in Political Science, Volume 1, Chapter 18, pp. 257-271. New York, NY: Oxford University Press. Print edition 2026. [DOI: 10.1093/oxfordhb/9780192868282.013.21](https://doi.org/10.1093/oxfordhb/9780192868282.013.21)  
 **Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Green_et_al_In_Progress.pdf) | [Abstract](#abs-green-leavitt-markovits2023)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-green-leavitt-markovits2023)
@@ -209,5 +186,28 @@ The social sciences in general and political science in particular have seen mar
   address   = {New York, NY},
   doi       = {10.1093/oxfordhb/9780192868282.013.21},
   note      = {Print edition 2026}
+}</pre>{% endraw %}
+</div>
+
+Bowers, J. and T. Leavitt (2020). Causality and design-based inference. In L. Curini and R. Franzese (Eds.), The SAGE Handbook of Research Methods in Political Science and International Relations, Volume 2, Chapter 41, pp. 769-804. Thousand Oaks, CA: SAGE Publications. [DOI: 10.4135/9781526486387.n44](https://doi.org/10.4135/9781526486387.n44)  
+**Preprint**:&nbsp;[PDF](https://tl2624.github.io/files/Bowers_Leavitt_2020.pdf) | [Abstract](#abs-bowers-leavitt2020)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-bowers-leavitt2020)
+
+<div class="pub-toggle-body" id="abs-bowers-leavitt2020" markdown="1">
+Counterfactual causal quantities cannot be observed, but researchers can use statistical procedures – namely, estimators and hypothesis tests – to draw inferences from data that can be observed. In this chapter, we present a unified account of estimation and testing for causal inference, showing how a study’s research design can provide a foundation for both estimators and tests. We show how certain characteristics of research designs can justify claims that a given estimator or test has ‘good’ properties (e.g., unbiasedness, consistency, controlled error rates). We first develop ideas in the context of a randomized controlled experiment. In that context, we juxtapose estimations of and tests about causal effects and then provide an explicit comparison of Fisherian and Neymanian hypothesis tests. We then extend our analysis to research designs that are either partially controlled (e.g., experiments with noncompliance and/or attrition) or uncontrolled (e.g., observational studies). We show the ways in which knowledge and assumptions about research design – as well as assessments of how inferences would change should these assumptions be false – constitute a reliable basis for causal inference. We conclude by discussing the value of design-based causal inference in light of recent debates on its role in social scientific inquiry more broadly.
+</div>
+
+<div class="pub-toggle-body" id="bib-bowers-leavitt2020">
+{% raw %}<pre>@incollection{bowers2020causality,
+  title     = {Causality and Design-Based Inference},
+  author    = {Bowers, Jake and Leavitt, Thomas},
+  editor    = {Curini, Luigi and Franzese, Robert},
+  booktitle = {The {SAGE} Handbook of Research Methods in Political Science and International Relations},
+  volume    = {2},
+  chapter   = {41},
+  pages     = {769--804},
+  year      = {2020},
+  publisher = {SAGE Publications},
+  address   = {Thousand Oaks, CA},
+  doi       = {10.4135/9781526486387.n44}
 }</pre>{% endraw %}
 </div>
