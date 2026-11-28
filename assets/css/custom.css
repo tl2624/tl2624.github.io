@@ -76,3 +76,63 @@
   overflow-x: auto;   /* a long BibTeX line scrolls inside the box, not the page */
   white-space: pre;
 }
+
+/* Phones and small tablets: the links used to sit on one line that scrolled
+   sideways with its scrollbar hidden, so only the first link or two could be
+   seen. Below 900px the name and the theme switch now share the first row
+   and the page links take the second, so every link is visible. The theme's
+   script moves the page down by the masthead's height, which now includes
+   both rows. */
+@media (max-width: 900px) {
+  .greedy-nav .visible-links {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    white-space: normal;
+    align-items: center;
+  }
+
+  .greedy-nav .visible-links > li {
+    margin-right: 0;
+    order: 2;
+  }
+
+  .greedy-nav .visible-links > li.masthead__menu-item--lg {
+    order: 0;
+    flex: 1 1 auto;
+    padding-right: 0;
+  }
+
+  .greedy-nav .visible-links > li#theme-toggle {
+    order: 1;
+    margin-left: auto;
+  }
+
+  /* Forces the page links onto a row of their own. */
+  .greedy-nav .visible-links::after {
+    content: "";
+    order: 1;
+    flex-basis: 100%;
+    height: 0;
+  }
+
+  .greedy-nav a {
+    margin: 0 1rem 0 0;
+    padding: 0.35rem 0;
+  }
+
+  .greedy-nav .visible-links > li#theme-toggle a {
+    margin-right: 0;
+  }
+
+  /* Fallback when scripts do not run: room for both rows. */
+  body {
+    padding-top: 96px;
+  }
+}
+
+/* The narrowest phones: slightly smaller links, so the four share one row. */
+@media (max-width: 360px) {
+  .greedy-nav .visible-links > li:not(.masthead__menu-item--lg) a {
+    font-size: 0.9em;
+  }
+}
