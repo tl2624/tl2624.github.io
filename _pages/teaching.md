@@ -1,6 +1,7 @@
 ---
 layout: single
 title: ""
+browser_title: "Teaching"
 permalink: /teaching/
 redirect_from:
   - /courses/

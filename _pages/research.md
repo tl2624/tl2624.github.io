@@ -1,6 +1,7 @@
 ---
 layout: single
 title: ""
+browser_title: "Research"
 permalink: /research/
 redirect_from:
   - /publications/

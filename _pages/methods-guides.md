@@ -1,6 +1,7 @@
 ---
 layout: single
 title: ""
+browser_title: "Methods Guides"
 permalink: /methods-guides/
 author_profile: true
 ---

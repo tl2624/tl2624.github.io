@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: ""
+browser_title: "CV"
 permalink: /cv/
 author_profile: true
 redirect_from:

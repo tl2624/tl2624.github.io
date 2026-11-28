@@ -6,12 +6,11 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
-{% endif %}
-
-{% if seo_title %}
-  {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
+{% comment %} The page name in the browser tab and in search results. browser_title sets it
+   without adding a heading to the page; a page with neither shows the site name alone. {% endcomment %}
+{% assign page_label = page.browser_title | default: page.title %}
+{% if page_label and page_label != "" %}
+  {% assign seo_title = page_label | append: " " | append: site.title_separator | append: " " | append: site.title | strip_html | strip_newlines | escape_once %}
 {% endif %}
 
 {% if site.url %}
