@@ -22,7 +22,6 @@ author_profile: true
 - **Public Affairs Capstone Seminar** (PAF 9190). Marxe School, Baruch College, CUNY. Fall 2026. [Syllabus](https://tl2624.github.io/files/PAF_9190.pdf)
 - **Advanced Quantitative Methods** (PAF 9177). Marxe School, Baruch College, CUNY. Fall 2024, Spring 2025. [Syllabus](https://tl2624.github.io/files/PAF_9177.pdf)
 - **Causal Analysis and Inference** (PAF 9272). Marxe School, Baruch College, CUNY. Spring 2024, Fall 2024, Spring 2025. [Syllabus](https://tl2624.github.io/files/PAF_9272.pdf)
-- **Data Analysis for Public Service** (PAF 9271). Marxe School, Baruch College, CUNY. Fall 2023, Spring 2024.
 
 ## Undergraduate
 
