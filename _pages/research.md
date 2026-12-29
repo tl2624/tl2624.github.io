@@ -50,7 +50,7 @@ Leavitt, T. and V. Rivera-Burgos. (In press). Navigating the Mismeasurement of I
 Researchers frequently deliver treatments through messages, as in many audit and get-out-the-vote (GOTV) experiments. These message-based experiments often hinge on intermediary variables—actions subjects must take to actually receive the treatment or control embedded in a message. Whether subjects open the message is a crucial intermediary step, which can serve as a condition for estimating downstream treatment effects or as an outcome of interest in its own right. Yet opens are often measured with error, most notably when some openers are misclassified as non-openers in email-based studies. We characterize the resulting bias, derive interpretable bounds on effects for well-defined subgroups, and provide sensitivity analyses for mismeasurement, thereby offering practical guidance for message-based experiments conducted through email and other communication technologies.
 </div>
 
-Leavitt, T. (2026). Beyond Pretrends: A Discordance-Based Sensitivity Analysis for Difference-in-Differences. *Observational Studies*, 12(3), 329-361 (lead article).  
+Leavitt, T. (2026). Beyond Pretrends: A Discordance-Based Sensitivity Analysis for Difference-in-Differences. *Observational Studies*, 12(3), 329-361 (lead article). [DOI: 10.1353/obs.00016](https://doi.org/10.1353/obs.00016)  
 **Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_2026b.pdf) | [Abstract](#abs-leavitt-did)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/did-discordance-sensitivity)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt-did)
 
 <div class="pub-toggle-body" id="abs-leavitt-did" markdown="1">
@@ -66,11 +66,12 @@ In the canonical Difference-in-Differences design, the control group’s post-tr
   number    = {3},
   pages     = {329--361},
   year      = {2026},
-  publisher = {University of Pennsylvania Press}
+  publisher = {University of Pennsylvania Press},
+  doi       = {10.1353/obs.00016}
 }</pre>{% endraw %}
 </div>
 
-Leavitt, T. and L. W. Miratrix. (2026). Building a Design-Based Matching Pipeline: From Principles to Practical Implementation in R. *Observational Studies*, 12(3), 475-537.  
+Leavitt, T. and L. W. Miratrix. (2026). Building a Design-Based Matching Pipeline: From Principles to Practical Implementation in R. *Observational Studies*, 12(3), 475-537. [DOI: 10.1353/obs.00022](https://doi.org/10.1353/obs.00022)  
 **Paper**:&nbsp;[PDF](https://tl2624.github.io/files/Leavitt_Miratrix_2026.pdf) | [Abstract](#abs-leavitt-miratrix)&nbsp;· **Replication&nbsp;material**:&nbsp;[GitHub](https://github.com/tl2624/matching-guide)&nbsp;· **Citation**:&nbsp;[BibTeX](#bib-leavitt-miratrix)
 
 <div class="pub-toggle-body" id="abs-leavitt-miratrix" markdown="1">
@@ -86,7 +87,8 @@ Matching, a canonical design for observational studies, takes many forms that re
   number    = {3},
   pages     = {475--537},
   year      = {2026},
-  publisher = {University of Pennsylvania Press}
+  publisher = {University of Pennsylvania Press},
+  doi       = {10.1353/obs.00022}
 }</pre>{% endraw %}
 </div>
 
